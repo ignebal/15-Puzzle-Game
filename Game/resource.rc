@@ -2,11 +2,15 @@
 #include "resource.h"
 
 IDI_APP ICON "app.ico"
+IDB_PICTURE BITMAP "picture.bmp"
 IDM_MAIN MENU
 BEGIN
     POPUP "&Game"
     BEGIN
         MENUITEM "&New Game", IDM_NEW
+        MENUITEM SEPARATOR
+        MENUITEM "&Save Game", IDM_SAVE
+        MENUITEM "&Load Game", IDM_LOAD
         MENUITEM SEPARATOR
         MENUITEM "E&xit", IDM_EXIT
     END

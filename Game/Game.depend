@@ -1,11 +1,12 @@
 # depslib dependency file v1.0
-1797581896 source:c:\users\igneb\onedrive\dokumentai\github\15 puzzle game\game\main.cpp
+1797585783 source:c:\users\igneb\onedrive\dokumentai\github\15 puzzle game\game\main.cpp
 	<windows.h>
+	<cstdio>
 	"resource.h"
 
-1797581896 c:\users\igneb\onedrive\dokumentai\github\15 puzzle game\game\resource.h
+1797585783 c:\users\igneb\onedrive\dokumentai\github\15 puzzle game\game\resource.h
 
-1797581896 source:c:\users\igneb\onedrive\dokumentai\github\15 puzzle game\game\resource.rc
+1797585784 source:c:\users\igneb\onedrive\dokumentai\github\15 puzzle game\game\resource.rc
 	<windows.h>
 	"resource.h"
 

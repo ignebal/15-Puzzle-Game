@@ -9,7 +9,13 @@
 #define IDM_NEW 201
 #define IDM_EXIT 202
 #define IDM_ABOUT 203
+#define IDM_SAVE 204
+#define IDM_LOAD 205
 
 #define IDI_APP 100
+
+#define IDB_PICTURE 104
+
+
 
 #endif
