@@ -1,0 +1,6 @@
+EXPORTS
+    DllMain @1
+    PuzzleIsSolved @2
+    PuzzleMove @3
+    PuzzleReset @4
+    PuzzleShuffle @5
